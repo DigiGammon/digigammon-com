@@ -25,6 +25,31 @@
 		min-width: 85vw;
 }
 
+
+@media (min-width: 768px) {
+	.w-md-40pct {
+		width: 40% !important;
+	}
+}
+  
+
+@media (min-width: 991px) {
+	.vertical-center {
+		margin: 0;
+		position: relative;
+		top: 50%;
+		-ms-transform: translateY(-50%);
+		transform: translateY(-50%);
+	}
+
+	.w-lg-60pct {
+		width: 60% !important;
+	}
+	
+}
+
+
+
 @media (min-width: 576px) {
 		.custom-container-style-3 {
 				min-width: 540px;
